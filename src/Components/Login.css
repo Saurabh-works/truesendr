@@ -1,0 +1,147 @@
+/* Page background */
+.login-page {
+  background: linear-gradient(to bottom, #e0f2ff, #ffffff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+
+/* Animation: fade and scale */
+@keyframes fadeScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Animation: logo drop */
+@keyframes dropIn {
+  0% {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Login box */
+.login-box {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  animation: fadeScale 0.6s ease-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Logo */
+.login-logo {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 0px;
+  object-fit: contain;
+  animation: dropIn 0.8s ease-out;
+}
+
+/* Headings */
+h1 {
+  margin-bottom: 0px;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+/* Input wrappers */
+.input-wrapper {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.input-wrapper input {
+  width: 80%;
+  padding: 12px 12px 12px 40px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-wrapper input:focus {
+  border-color: #1E81D1;
+  box-shadow: 0 0 5px rgba(30, 129, 209, 0.5);
+}
+
+/* Input icons */
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 40px;
+  transform: translateY(-50%);
+  color: #aaa;
+}
+
+/* Login button */
+.login-btn {
+  width: 80%;
+  padding: 12px;
+  background: #1E81D1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 5px 15px rgba(30, 129, 209, 0.3);
+  background: #0f5ca7;
+}
+
+/* Error message */
+.error-text {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* Animation for the form on submit */
+.login-animating {
+  animation: pulseOut 0.8s ease-in-out forwards;
+}
+
+@keyframes pulseOut {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(0.96);
+    opacity: 0.5;
+  }
+}

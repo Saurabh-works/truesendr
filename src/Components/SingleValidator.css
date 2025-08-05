@@ -1,0 +1,157 @@
+
+
+.container {
+  width: 100%;
+  padding: 2rem 3rem;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.single-header {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #2d2d2d;
+  text-align: Center;
+  margin-bottom: 20px;
+}
+
+.input-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.input-bar input {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-width: 600px;
+  font-size: 1.2rem;
+}
+
+.input-bar button {
+  width: 30%;
+  padding: 0.75rem 5rem;
+  background-color: #2f80ed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.input-bar button:hover {
+  background-color: #2565c3;
+}
+
+.validation-summary {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.validation-summary .icon {
+  font-size: 1.5rem;
+  color: #27ae60;
+}
+
+.validation-summary .info h2 {
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.validation-summary .info p {
+  margin: 0 0 0;
+  font-size: 1rem;
+  color: #666;
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  justify-content: center;
+  margin-top: 4rem;
+  animation: fadeInUp 0.6s ease-in-out;
+}
+
+.card {
+  background-color: #f7f7f7;
+  border-radius: 14px;
+  padding: 1rem;
+  min-width: 180px;
+  flex: 1 1 220px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h4 {
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card p {
+  margin: 0.25rem 0;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.card strong {
+  font-size: 1rem;
+  color: #222;
+  display: block;
+  font-weight: 600;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .input-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .input-bar input,
+  .input-bar button {
+    width: 100%;
+  }
+
+  .card-grid {
+    flex-direction: column;
+  }
+}
